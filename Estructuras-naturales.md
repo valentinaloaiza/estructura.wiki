@@ -22,10 +22,25 @@ Son estructuras, también denominadas laminares o de cáscara, que presentan una
 
 ejemplos: las carrocerías de los coches, o cubiertas planas o abovedadas de hormigón armado de pequeño espesor.
 
-**3.Estructuras abovedadas:**
+**3. Estructuras abovedadas:**
 Son estructuras formadas por arcos y bóvedas que permiten cubrir espacios mayores y aumentar los huecos en las estructuras. Los arcos y las bóvedas están formados por piezas denominadas dovelas que trabajan resistiendo las fuerzas que reciben y transmiten, llamadas empujes, mediante esfuerzos de compresión.
 
-ejemplos:Arcos:
+ejemplos: Bóvedas, Arcos, Cúpulas, 
+
+ **4. Estructuras de armazón**:
+Son estructuras constituidas por una sucesión de elementos horizontales (vigas) y verticales (soportes y pilares) que forman una trama plana, denominada pórtico. Los pórticos son entramados planos o superficiales que forman las estructuras volumétricas mediante elementos de unión con otros pórticos planos.
+
+ejemplos: Trianguladas, Entramadas, Colgadas, puentes colgantes, Torre alta tensión.
+
+**5. Estructuras trianguladas:**
+Son estructuras formadas por elementos lineales de poca sección denominadas barras que crean superficies estructurales planas o tridimensionales mediante la repetición de formas triangulares. Las uniones entre barras normalmente no son rígidas para evitar rigideces perjudiciales, sin embargo, sin que exista la posibilidad de que las barras se deformen, los triángulos que forman la pieza base de las estructuras son indeformables.
+
+ejemplos: Grúas, torres de alta tensión, un puente, el triangulo de cristal del Louvre.
+
+**6. Estructuras colgantes:**
+Se basan en empleo de elementos tipo cable o cuerda, denominados tirantes; que funcionan únicamente a tracción y sirven para sustentar otros elementos. Es la estructura típica de los puentes colgantes.
+
+ejemplos: PUENTE DE MILLAU, PUENTE DEL BÓSFORO, PUENTE DE CARLOS, SYDNEY HARBOUR BRIDGE, PUENTE DE LAS CADENAS 
 
 
 
