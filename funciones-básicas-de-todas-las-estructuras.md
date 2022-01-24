@@ -4,3 +4,5 @@ cargas siempre están presentes en la naturaleza.
 
 ejemplos: la gravedad, el viento, el oleaje, etc.
 
+
+
