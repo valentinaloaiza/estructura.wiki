@@ -1,4 +1,5 @@
-**LA ESCASES DE AGUA POTABLE EN COLOMBIA  **
+✰LA ESCASES DE AGUA POTABLE EN COLOMBIA ✰
+
 este proyecto lo queremos realizar ya que queremos mejorar, la vida de las personas instalando acueductos en diferentes partes del pais; para que  los hogares tengan agua potable  y de esta manera mejorar la calidad de vida de las personas.
 
 lo primero que debemos hacer es registrar cuales son los lugares que no tienen este servicio.
