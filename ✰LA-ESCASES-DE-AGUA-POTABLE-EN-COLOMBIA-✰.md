@@ -4,4 +4,4 @@ este proyecto lo queremos realizar ya que queremos mejorar, la vida de las perso
 
 lo primero que debemos hacer es registrar cuales son los lugares que no tienen este servicio.
 después de esto debemos ver como se van a instalar los acueductos y pensamos en un nacimiento de agua ya que seria una manera muy buena de brindar
-este servicio, bueno empezamos con este 
+este servicio, bueno empezamos con este proceso de 
