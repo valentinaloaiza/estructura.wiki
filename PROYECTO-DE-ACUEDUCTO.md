@@ -9,4 +9,4 @@ NATHALY CORREA SANCHEZ
 1. **FORMULACION DE LA SITUACION PROBLEMA** :
 
 
-![ACUEDUCTO](blob:https://web.whatsapp.com/e76bf755-d177-4b1f-b63f-e2f401ab62a4)   
+  
