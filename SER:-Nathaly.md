@@ -1,6 +1,6 @@
 ¿Qué ha significado para mí trabajar en equipo en la solución de un problema del contexto?
 
-R// trabajar en equipo nos ayuda a solucionar las dificultades y si trabajamos juntos  buscamos la mejor estrategia y nos ayudan a mejorar cada dia.
+R// trabajar en equipo nos ayuda a solucionar las dificultades y si trabajamos juntos  buscamos la mejor estrategia y nos ayudan a mejorar cada día.
 
 ¿Cuáles han sido las mayores dificultades que hemos enfrentado en mi familia durante este tiempo?
 
@@ -15,7 +15,12 @@ R// bien porque con mis compañeros nos apoyamos y nos ayudamos mutuamente  y la
 
 
 ¿Qué ha sido lo más difícil, lo más curioso y lo mejor de este tiempo?
-R// pues yo diria que lo mas curioso de todo este tiempo ha sido
+
+R// pues yo diría que los mas difícil de este tiempo es que no podíamos salir, no podíamos ver a nuestros amigos incluso a muchos de mis familiares esto fue muy frustrante para todos.
+
+¿Cuál ha sido el impacto al terminar este primer semestre con el retorno a clases?
+
+R// pues todo a sido mucho mejor porque siempre que estando presencial aprendemos mas y entendemos mas además que puedo compartir con mis amigos día a día .
 
 
 
