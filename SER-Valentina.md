@@ -1,5 +1,5 @@
 "El talento gana partidos, pero el trabajo en equipo y la inteligencia ganan campeonatos"
-
+**Ojo con las tildes**
 ¿Qué ha significado para mí trabajar en equipo en la solución de un problema del contexto?
 
 R// Que es muy importante por que haci nos podemos ayudar los unos a los otros y solucionar las cosas mas rápido, y haci no me sentiría sola con los trabajos  
